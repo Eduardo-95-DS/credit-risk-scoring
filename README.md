@@ -125,8 +125,11 @@ The project also found the limits of that score, and they are part of the result
 
 # **10. Next steps to improve**
 **1.** Reject inference, so the score can also be used on the population the bank rejects today.
+
 **2.** Retrain on a more recent window and monitor the PSI of the variables and of the score.
+
 **3.** Review the delay features that enter the model together and share the effect, some of them with a sign against what was expected.
+
 **4.** Simulate the adjusted terms of band 2 and bring the margin and loss figures needed to measure the policy in money.
 
 # **Repository**
