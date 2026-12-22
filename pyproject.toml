@@ -1,0 +1,30 @@
+[project]
+name = "credit-project"
+version = "0.1.0"
+description = "Modelo de inadimplência e política de crédito"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "boruta>=0.4.3",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "jupyterlab-execute-time>=3.3.0",
+    "jupyterlab-rise>=0.43.1",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.1",
+    "openpyxl>=3.1.5",
+    "optuna>=5.1.0",
+    "pandas>=3.0.3",
+    "pip>=26.2.1",
+    "pyarrow>=26.0.0",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.18.0",
+    "shap>=0.54.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "jupyterlab>=4.6.1",
+]
